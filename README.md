@@ -1,23 +1,23 @@
-# 📄 Research Paper Chatbot
+#  Research Paper Chatbot
 
 A **Retrieval-Augmented Generation (RAG) based chatbot** that allows users to upload research papers and ask questions about them. The system extracts content from documents, stores them with unique document IDs, and retrieves relevant information to generate accurate answers.
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 📑 Upload research papers (PDF)
-- 🆔 Automatic document ID generation for each file
-- 📊 Extracts and stores document content
-- 🔍 Context-aware search from uploaded papers
-- 💬 Ask questions about specific research papers
-- 📌 Fetch paper title and details from selected document
-- ⚡ Fast retrieval using vector search
-- 🤖 AI-powered response generation
+-  Upload research papers (PDF)
+-  Automatic document ID generation for each file
+-  Extracts and stores document content
+-  Context-aware search from uploaded papers
+-  Ask questions about specific research papers
+-  Fetch paper title and details from selected document
+-  Fast retrieval using vector search
+-  AI-powered response generation
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - LangChain
@@ -27,7 +27,7 @@ A **Retrieval-Augmented Generation (RAG) based chatbot** that allows users to up
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 research-paper-chatbot/
@@ -43,7 +43,7 @@ research-paper-chatbot/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### 1. Clone the repository
 ```bash
@@ -75,7 +75,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Usage
+## Usage
 
 Run the chatbot:
 
@@ -91,7 +91,7 @@ python main.py
 
 ---
 
-## 💡 How It Works
+## How It Works
 
 1. User uploads a research paper.
 2. Text is extracted and converted into embeddings.
@@ -101,7 +101,7 @@ python main.py
 
 ---
 
-## 🎯 Future Improvements
+## Future Improvements
 
 - Web interface (Streamlit / React)
 - Multi-document comparison
@@ -112,12 +112,8 @@ python main.py
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to fork the repository and submit a pull request.
 
----
 
-## 📜 License
-
-This project is for academic and educational purposes.
