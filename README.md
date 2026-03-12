@@ -34,7 +34,6 @@ research-paper-chatbot/
 │
 ├── rag.py                 # RAG pipeline
 ├── ingest.py              # Document ingestion & doc ID generation
-├── main.py                # Entry point
 ├── data/                  # Uploaded documents
 ├── vector_store/          # Stored embeddings
 ├── requirements.txt
